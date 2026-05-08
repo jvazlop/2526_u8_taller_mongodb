@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.TestProductoRepositorio" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-05-08T08:24:57.826Z" hostname="MASTER" time="0.024">
+  <properties/>
+  <testcase name="deberia eliminar producto exitosamente()" classname="test.TestProductoRepositorio" time="0.003"/>
+  <testcase name="deberia buscar todos los productos()" classname="test.TestProductoRepositorio" time="0.004"/>
+  <testcase name="deberia insertar producto exitosamente()" classname="test.TestProductoRepositorio" time="0.004"/>
+  <testcase name="deberia insertar multiples productos exitosamente()" classname="test.TestProductoRepositorio" time="0.003"/>
+  <testcase name="deberia modificar stock exitosamente()" classname="test.TestProductoRepositorio" time="0.003"/>
+  <testcase name="deberia contar productos correctamente()" classname="test.TestProductoRepositorio" time="0.002"/>
+  <testcase name="deberia actualizar producto exitosamente()" classname="test.TestProductoRepositorio" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

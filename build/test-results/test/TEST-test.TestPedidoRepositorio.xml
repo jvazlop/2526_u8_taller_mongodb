@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.TestPedidoRepositorio" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-05-08T08:24:55.836Z" hostname="MASTER" time="1.984">
+  <properties/>
+  <testcase name="deberia insertar pedido exitosamente()" classname="test.TestPedidoRepositorio" time="1.557"/>
+  <testcase name="deberia marcar pedido como entregado()" classname="test.TestPedidoRepositorio" time="0.076"/>
+  <testcase name="deberia eliminar pedido exitosamente()" classname="test.TestPedidoRepositorio" time="0.036"/>
+  <testcase name="deberia cancelar pedido exitosamente()" classname="test.TestPedidoRepositorio" time="0.004"/>
+  <testcase name="deberia insertar multiples pedidos exitosamente()" classname="test.TestPedidoRepositorio" time="0.052"/>
+  <testcase name="deberia actualizar estado exitosamente()" classname="test.TestPedidoRepositorio" time="0.004"/>
+  <testcase name="deberia buscar todos los pedidos()" classname="test.TestPedidoRepositorio" time="0.237"/>
+  <testcase name="deberia actualizar pedido exitosamente()" classname="test.TestPedidoRepositorio" time="0.003"/>
+  <testcase name="deberia contar pedidos correctamente()" classname="test.TestPedidoRepositorio" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

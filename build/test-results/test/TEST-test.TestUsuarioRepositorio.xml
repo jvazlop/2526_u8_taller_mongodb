@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="test.TestUsuarioRepositorio" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-05-08T08:24:57.853Z" hostname="MASTER" time="0.021">
+  <properties/>
+  <testcase name="deberia buscar todos los usuarios()" classname="test.TestUsuarioRepositorio" time="0.004"/>
+  <testcase name="deberia eliminar usuario exitosamente()" classname="test.TestUsuarioRepositorio" time="0.003"/>
+  <testcase name="deberia actualizar usuario exitosamente()" classname="test.TestUsuarioRepositorio" time="0.002"/>
+  <testcase name="deberia insertar usuario exitosamente()" classname="test.TestUsuarioRepositorio" time="0.003"/>
+  <testcase name="deberia actualizar activo exitosamente()" classname="test.TestUsuarioRepositorio" time="0.002"/>
+  <testcase name="deberia contar usuarios correctamente()" classname="test.TestUsuarioRepositorio" time="0.001"/>
+  <testcase name="deberia insertar multiples usuarios exitosamente()" classname="test.TestUsuarioRepositorio" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
